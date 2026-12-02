@@ -31,13 +31,3 @@
 <br>
 
 <br>
-
-
-#### :pencil2: Study log
-<br>
-
-
-
-[![Velog's GitHub stats](https://velog-readme-stats.vercel.app/api?name=hyunjun9788)](https://velog.io/@hyunjun9788)
-<br>
-<br>
